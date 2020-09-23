@@ -4,9 +4,9 @@
 * [Software](https://github.com/christian-7/SMLM_Tutorial/wiki/5.-Software)
 ***
 **General SMLM**
-* [Localize cspline](https://github.com/christian-7/SMLM_Tutorial/wiki/1.-Localization,-correction,-filtering) 
-* [Viewer / CC drift correct](https://github.com/christian-7/MultiColorSPR/wiki/Viewer---CC-drift-correction) 
-* [LWM Transformation](https://github.com/christian-7/MultiColorSPR/wiki/Image-Registration) 
+* [Localize](https://github.com/christian-7/SMLM_Tutorial/wiki/1.-Localization,-correction,-filtering) 
+* [Drift correction](https://github.com/christian-7/MultiColorSPR/wiki/Viewer---CC-drift-correction) 
+* [Channel registration](https://github.com/christian-7/MultiColorSPR/wiki/Image-Registration) 
 * [Fiducial drift Correction](https://github.com/christian-7/MultiColorSPR/wiki/Drift-correction)
 
 **Photophysics**
