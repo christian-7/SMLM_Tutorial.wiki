@@ -7,7 +7,6 @@
 * [Localize](https://github.com/christian-7/SMLM_Tutorial/wiki/1.-Localization,-correction,-filtering) 
 * [Drift correction](https://github.com/christian-7/SMLM_Tutorial/wiki/Drift-Correction) 
 * [Channel registration](https://github.com/christian-7/MultiColorSPR/wiki/Image-Registration) 
-* [Fiducial drift Correction](https://github.com/christian-7/MultiColorSPR/wiki/Drift-correction)
 
 **Photophysics**
 * [Analyze dye photophysics](https://github.com/christian-7/SMLM_Tutorial/wiki/2.-Photophysics) 
