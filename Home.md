@@ -11,9 +11,9 @@ This page describes how to perform a single-molecule calibration experiment and 
 #### 3. Spatial analysis, clustering
 Here you'll see how to perform a basic spatial analysis using simple density-based clustering and refer to more complex analysis schemes. 
 #### 4. Tracking
-The tracking page describes how to link molecule positions between frames to extract molecule diffusion properties from live cell experiments. 
+The tracking page describes how to link molecule positions between frames to extract molecule diffusion properties from live-cell experiments. 
 #### 5. Software
-SMLM is not possible without the right software tools. A number of excellent open-source software platforms are available trough the SMLM community. While I provide some of my personal analysis scripts in this repository, I summarize what else is available and give main applications. 
+SMLM is not possible without the right software tools. A number of excellent open-source software platforms are available through the SMLM community. While I provide some of my personal analysis scripts in this repository, I summarize what else is available and give main applications. 
 #### 6. References
 If you want to know more. I further provide references throughout the other sections.
 
