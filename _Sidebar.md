@@ -1,6 +1,6 @@
 **Introduction**
 * [Home](https://github.com/christian-7/SMLM_Tutorial/wiki)
-* [SMLM 101](hhttps://github.com/christian-7/SMLM_Tutorial/wiki/SMLM-Primer)
+* [SMLM 101](https://github.com/christian-7/SMLM_Tutorial/wiki/SMLM-Primer)
 
 **1. General SMLM**
 * [Localize](https://github.com/christian-7/SMLM_Tutorial/wiki/1.-Localization,-correction,-filtering) 
