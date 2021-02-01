@@ -7,7 +7,9 @@ How an individual molecule looks like through a microscope can be precisely pred
   <br><br> <br><br> 
 ### How to achieve photoswitching? The acronyms. 
  
-There are three main SMLM techniques that use different mechanisms to induce photoswitching. 
+There are three popular SMLM techniques that use different mechanisms to induce photoswitching. 
+
+<img align="right" src="https://github.com/christian-7/SMLM_Tutorial/blob/master/documentation/A8D9CDBF-11B2-42C6-85C8-512FEC348765.png" width="600">
 
 **ST**ochastic **O**ptical **R**econstruction **M**icropscopy (STORM), uses the chemically-induced photoswitching of red cyanine dyes. 
 
