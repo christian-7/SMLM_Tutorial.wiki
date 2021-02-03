@@ -4,7 +4,7 @@
 
 ### Content
 
-#### 1. Gerneral SMLM 
+#### 1. General SMLM 
 Here I describe the common SMLM data analysis workflow starting from localization over filtering and image reconstruction.  
 #### 2. Photophysics, Grouping, Counting 
 This page describes how to perform a single-molecule calibration experiment and provides some scripts to extract quantitative information. I provide and demonstrate analysis of a test dataset of Alexa647-labelled antibodies. Blinking characteristics can be used in the following to group (merge) blinking events and estimate molecule quantities. 
