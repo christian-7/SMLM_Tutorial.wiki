@@ -2,6 +2,8 @@
 
 <img align="right" src="https://github.com/christian-7/SMLM_Tutorial/blob/master/documentation/Cos7_MT_3DSTORM_BW.png" width="500"> Single-molecule localization microscopy (SMLM) relies on the temporally separated emission of individual molecules. While the acquired image is still diffraction limited, due to their sparsity, each molecule can be localized at nanometer precision and their coordinates accumulated to form a super-resolved image. But the power of SMLM goes far beyond generating images. Computational analysis tools allow extracting the spatial organization, colocalization, clustering, and dynamics of individual molecules, which has transformed the study of nanoscale biology over the past decade. This wiki gives an introduction to SMLM and mostly practical information to get you started with your own experiments or data analysis.  
 
+Start [here ](https://github.com/christian-7/SMLM_Tutorial/wiki/SMLM-Primer)to get a crash course into SMLM.
+
 ### Content
 
 #### 1. General SMLM 
