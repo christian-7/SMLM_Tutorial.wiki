@@ -15,11 +15,10 @@ There are three popular SMLM techniques that use different mechanisms to induce 
 
 DNA - **P**oint **A**cculumation **I**n **N**anoscale **T**opography (PAINT), relies on the controlled transient hybridization of short DNA oligonucleotides to achieve single-molecule blinking. The two complementary oligos, the docking and the imager strand, are coupled to the sample (e.g. an antibody) and a fluorescent reporter respectively. [(Jungmann, 2010)](https://pubs.acs.org/doi/10.1021/nl103427w) 
 
-This is a short list of the most prominent SMLM techniques. Various variations were developed during the last decade. Please see the [References](https://github.com/christian-7/SMLM_Tutorial/wiki/6.-References) section for a broader overview.
+This is a short list of the three widely used SMLM techniques. Various variations were developed during the last decade. Please see the [References](https://github.com/christian-7/SMLM_Tutorial/wiki/6.-References) section for a broader overview.
  
 <br><br> <br><br> 
 
-### How to use it? The workflow. 
+### How to use it? The workflow. <img align="right" src="https://github.com/christian-7/SMLM_Tutorial/blob/master/documentation/SMLM_Workflow.png" width="600"> 
 
-<img align="right" src="https://github.com/christian-7/SMLM_Tutorial/blob/master/documentation/SMLM_Workflow.png" width="600"> 
-
+The workflow when using the different SMLM techniques can be broken down into a few general steps. Following the sample preparation, which is specific to the used method, the blinking sample is imaged using a suitable microscope. Connected to the microscope is a sensitive camera detector with a build-in pixelated sensor chip. A series of images is then acquired, with each frame containing individual blinking events in the form of a PSF. Each PSF on the pixelated sensor can then be localized with sub-pixel precision. The resulting localization list can later be used to generate a super-resolved image or for other quantitative analysis as also presented on this wiki. 
