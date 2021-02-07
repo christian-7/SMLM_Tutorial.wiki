@@ -1,3 +1,8 @@
+<p align="center">
+  <img width="800" src="https://github.com/christian-7/SMLM_Tutorial/blob/master/documentation/IMG_0227.jpg">
+</p>
+
+
 This function corrects image aberrations differently affecting SMLM datasets taken in separate fluorescence emission channels. The correction procedure is divided into two steps. First, a local wheighted mean transformation (LWM) is calculated from two images showing fluorescent beads in both emission channels. 
 **Important**: Take fluorescent bead reference images periodically to ensure proper image registration.
 During the `Drift correction`, fiducials are used to track and correct for sample drift during the STORM acquisition. Fiducials visible in both emission channels are then used for the second correction step where the drift corrected fiducial centers are matched using a rigid translation.
