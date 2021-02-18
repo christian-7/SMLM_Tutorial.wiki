@@ -17,7 +17,7 @@ Following the localization step, the dataset needs to be corrected for sample dr
 
 Filtering then concludes the initial data processing. Simply speaking, low-quality localization need to be removed to achieve a high-quality representation of your SMLM dataset. Standard filters include:
 
-number of photons - remove localization with too few photons  <br>
-Min/Max sigma - remove out of focus localizations <br>
-uncertainty - remove localization with high uncertainty <br>
-frames - remove localization from high-density periods, i.e. if a pre-bleach was required and recorded 
+* number of photons - remove localization with too few photons  <br>
+* Min/Max sigma - remove out of focus localizations <br>
+* uncertainty - remove localization with high uncertainty <br>
+* frames - remove localization from high-density periods, i.e. if a pre-bleach was required and recorded 
