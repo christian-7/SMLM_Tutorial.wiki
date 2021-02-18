@@ -3,7 +3,7 @@
 * [SMLM 101](https://github.com/christian-7/SMLM_Tutorial/wiki/SMLM-Primer)
 
 **1. General SMLM**
-* [Localize](https://github.com/christian-7/SMLM_Tutorial/wiki/1.-Localization,-correction,-filtering) 
+* [Localize](https://github.com/christian-7/SMLM_Tutorial/wiki/Basic-SMLM-processing) 
 * [Drift correction](https://github.com/christian-7/SMLM_Tutorial/wiki/Drift-Correction) 
 * [Channel registration](https://github.com/christian-7/SMLM_Tutorial/wiki/Channel-registration) 
 
