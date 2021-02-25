@@ -9,7 +9,7 @@
 
 **2. Photophysics, Grouping, Counting**
 * [Analyze dye photophysics](https://github.com/christian-7/SMLM_Tutorial/wiki/2.-Photophysics) 
-* [Grouping](https://github.com/christian-7/SMLM_Tutorial/wiki/2.-Photophysics)
+* [Grouping](https://github.com/christian-7/SMLM_Tutorial/wiki/Grouping)
 * Counting (under construction) 
 
 **3. Spatial Analysis, Clustering**
