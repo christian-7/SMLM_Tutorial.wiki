@@ -17,5 +17,5 @@ After obtaining these parameters, use the script [photophys_grouping.m](https://
 smartMerging
 <img align="right" src="https://github.com/christian-7/SMLM_Tutorial/blob/master/documentation/workflow1-02.png" width="500">
 <img align="right" src="https://github.com/christian-7/SMLM_Tutorial/blob/master/documentation/workflow1-03.png" width="200">
-<img align="left" src="https://github.com/christian-7/SMLM_Tutorial/blob/master/documentation/cent3.png" width="500">
+<img align="left" src="https://github.com/christian-7/SMLM_Tutorial/blob/master/documentation/cent3.png" width="1000">
 
