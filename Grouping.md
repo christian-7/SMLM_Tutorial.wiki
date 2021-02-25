@@ -14,7 +14,7 @@ After obtaining these parameters, use the script [photophys_grouping.m](https://
 ***
 
 
-## smartMerging
+### smartMerging
 
 <img align="left" src="https://github.com/christian-7/SMLM_Tutorial/blob/master/documentation/workflow1-03.png" width="200">
 
@@ -22,13 +22,13 @@ After obtaining these parameters, use the script [photophys_grouping.m](https://
 1. initial tracking to identify molecule candidates
 2. calculate the probability for each localization to be part of a molecule 
 3. calculate the probability-weighted center of each track
-4. generate photon-weighted 2D histogram
+4. generate a photon-weighted 2D histogram
  
-<br> <br>  <br> <br> 
+<br> <br> 
 
 <img align="left" src="https://github.com/christian-7/SMLM_Tutorial/blob/master/documentation/workflow1-02.png" width="500">
 
-<br> <br>
+<br> <br> <br> <br>  <br> <br> <br> <br>  <br> <br> <br> <br>  <br> <br> <br> <br>  <br> <br> 
 
 ### simulated example 
 
