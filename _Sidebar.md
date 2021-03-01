@@ -16,7 +16,8 @@
 * [Clustering (under construction)](https://github.com/christian-7/SMLM_Tutorial/wiki/3.-Clustering) 
 
 **4. Tracking**
-* [sptPALM (under construction)](https://github.com/christian-7/SMLM_Tutorial/wiki/4.-Tracking) 
+* [sptPALM](https://github.com/christian-7/SMLM_Tutorial/wiki/4.-Tracking) 
+* [SPT processing (under construction)](https://github.com/christian-7/SMLM_Tutorial/wiki/SPT-processing)
 
 **5. Software**
 * [Software](https://github.com/christian-7/SMLM_Tutorial/wiki/5.-Software)
