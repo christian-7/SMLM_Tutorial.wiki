@@ -1,9 +1,9 @@
-<img align="right" src="https://github.com/christian-7/SMLM_Tutorial/blob/master/documentation/MSD_2.png" width="300"> 
+
 In this section, we will process the tracking results (i.e. the trajectories) from [sptPALM](https://github.com/christian-7/SMLM_Tutorial/wiki/4.-Tracking) to retrieve some basic parameters on the particle dynamics. 
 <br> <br>
 A common, if not the most common analysis starts with calculating the so-called **mean square displacement (MSD)**. 
 <br> <br>
-
+<img align="right" src="https://github.com/christian-7/SMLM_Tutorial/blob/master/documentation/MSD_2.png" width="300"> 
 <img align="right" src="https://github.com/christian-7/SMLM_Tutorial/blob/master/documentation/MSD_1.png" width="300"> 
 The MSD <r^2> describes the average of the squared distances between a trajectory's start and end position for all time lags (delta t). It is important because from inspection of the MSD plot, you can obtain information about the mode of motion. This type of movement can then be used for data interpretation in a biological context. The following types of movement can be identified from the MSD plot and/or fitting the MSD vs. lag time plot. See the schematic on the right (Taken from [Ruthardt, Mol Ther, 2011](https://linkinghub.elsevier.com/retrieve/pii/S1525001616324868)). 
 <br> <br>
