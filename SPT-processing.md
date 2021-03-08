@@ -15,18 +15,25 @@ Fitting 91 curves of MSD = f(t), taking only the first 25% of each curve... Done
 Estimation of the diffusion coefficient from linear fit of the MSD curves:
 D = 0.0256 +/- 0.0359 (mean +/- std, N = 6)`
 <br> <br>
-Without clearing the workspace, open the script `tracks_post_processing.m`
 
 <img align="right" src="https://github.com/christian-7/SMLM_Tutorial/blob/master/documentation/TrackingPP_1.png" width="900"> 
 
 The first cell produces an overlay of all MSD curves together with the average curve on the right. Note that with increasing lag time, fewer data points are available which leads to increased uncertainty of the MSD values. The diffusion coefficient is thus measured by performing a linear fit of only the first part of the MSD curve. 
 
-<img align="right" src="https://github.com/christian-7/SMLM_Tutorial/blob/master/documentation/TrackingPP_3.png" width="500"> 
+Without clearing the workspace, open the script `tracks_post_processing.m`
+<br> <br>
+This short script produces three outputs. 
 
-The next output is a histogram of the calculated diffusion coefficients. 
+1. A side-by-side view of mobile and immobile trajectories along with a rendered representation of the corresponding localizations. 
+2. A histogram of the diffusion coefficients
+3. Two separate MSD plots for mobile and immobile trajectories. 
+<br> <br>
+Note that the script uses a threshold to discriminate mobile from immobile.
 
-<img align="right" src="https://github.com/christian-7/SMLM_Tutorial/blob/master/documentation/TrackingPP_4.png" width="500"> 
-<img align="right" src="https://github.com/christian-7/SMLM_Tutorial/blob/master/documentation/TrackingPP_5.png" width="500"> 
 <img align="right" src="https://github.com/christian-7/SMLM_Tutorial/blob/master/documentation/TrackingPP_7.png" width="900"> 
+<img align="right" src="https://github.com/christian-7/SMLM_Tutorial/blob/master/documentation/TrackingPP_3.png" width="400"> 
+<br> <br>
+<img align="right" src="https://github.com/christian-7/SMLM_Tutorial/blob/master/documentation/TrackingPP_4.png" width="400"> 
+<img align="right" src="https://github.com/christian-7/SMLM_Tutorial/blob/master/documentation/TrackingPP_5.png" width="400"> 
 
 
