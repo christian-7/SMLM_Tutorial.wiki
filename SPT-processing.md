@@ -19,7 +19,7 @@ Without clearing the workspace, open the script `tracks_post_processing.m`
 
 <img align="right" src="https://github.com/christian-7/SMLM_Tutorial/blob/master/documentation/TrackingPP_1.png" width="900"> 
 
-The first cell produces an overlay of all MSD curves
+The first cell produces an overlay of all MSD curves together with the average curve on the right. Note that with increasing lag time, fewer data points are available which leads to increased uncertainty of the MSD values. The diffusion coefficient is thus measured by performing a linear fit of only the first part of the MSD curve. 
 
 <img align="right" src="https://github.com/christian-7/SMLM_Tutorial/blob/master/documentation/TrackingPP_3.png" width="500"> 
 <img align="right" src="https://github.com/christian-7/SMLM_Tutorial/blob/master/documentation/TrackingPP_4.png" width="500"> 
