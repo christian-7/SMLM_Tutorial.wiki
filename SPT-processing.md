@@ -18,6 +18,9 @@ D = 0.0256 +/- 0.0359 (mean +/- std, N = 6)`
 Without clearing the workspace, open the script `tracks_post_processing.m`
 
 <img align="right" src="https://github.com/christian-7/SMLM_Tutorial/blob/master/documentation/TrackingPP_1.png" width="900"> 
+
+The first cell produces an overlay of all MSD curves
+
 <img align="right" src="https://github.com/christian-7/SMLM_Tutorial/blob/master/documentation/TrackingPP_3.png" width="500"> 
 <img align="right" src="https://github.com/christian-7/SMLM_Tutorial/blob/master/documentation/TrackingPP_4.png" width="500"> 
 <img align="right" src="https://github.com/christian-7/SMLM_Tutorial/blob/master/documentation/TrackingPP_5.png" width="500"> 
