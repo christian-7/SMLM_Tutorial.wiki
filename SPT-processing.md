@@ -32,7 +32,7 @@ Note that the script uses a threshold to discriminate mobile from immobile.
 
 <img align="right" src="https://github.com/christian-7/SMLM_Tutorial/blob/master/documentation/TrackingPP_7.png" width="900"> 
 <img align="left" src="https://github.com/christian-7/SMLM_Tutorial/blob/master/documentation/TrackingPP_3.png" width="400"> 
-<br> <br>
+<br> <br><br> <br><br> <br><br> <br>
 <img align="left" src="https://github.com/christian-7/SMLM_Tutorial/blob/master/documentation/TrackingPP_4.png" width="400"> 
 <img align="right" src="https://github.com/christian-7/SMLM_Tutorial/blob/master/documentation/TrackingPP_5.png" width="400"> 
 
