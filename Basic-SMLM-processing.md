@@ -21,3 +21,10 @@ Filtering then concludes the initial data processing. Simply speaking, low-quali
 * Min/Max sigma - remove out of focus localizations <br>
 * uncertainty - remove localization with high uncertainty <br>
 * frames - remove localization from high-density periods, i.e. if a pre-bleach was required and recorded 
+
+## Rendering
+
+Images in SMLM are reconstructions of the localization data into a pixelated format. The simplest way to render an image is to bin the data into a 2D histogram. Since each localization is measured with a certain precision (i.e. the localization precision) this needs to be taken into account. Thus each binned localization is blurred using a gaussian filter with the width according to the localization precision.
+ <br> <br>
+Taken together, an SMLM reconstruction represents a probability map of the positions of all the molecules within the sample. 
+
