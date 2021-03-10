@@ -27,4 +27,5 @@ Filtering then concludes the initial data processing. Simply speaking, low-quali
 Images in SMLM are reconstructions of the localization data into a pixelated format. The simplest way to render an image is to bin the data into a 2D histogram. Since each localization is measured with a certain precision (i.e. the localization precision) this needs to be taken into account. Thus each binned localization is blurred using a gaussian filter with the width according to the localization precision.
  <br> <br>
 Taken together, an SMLM reconstruction represents a probability map of the positions of all the molecules within the sample. 
-
+ <br> <br>
+An important parameter is the pixel size. Although in SMLM we achieve nanometer precision, we might not have enough localizations (density) to populate all pixels within an image adequately (undersampling). Conversely, we don't want to lose resolution by choosing a too-large pixel size. Typically, choosing the pixel size around the localization precision (10-20 nm) is a good starting point.  
