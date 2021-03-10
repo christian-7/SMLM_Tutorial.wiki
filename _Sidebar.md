@@ -23,8 +23,8 @@
 * [General STORM data](https://github.com/christian-7/MultiColorSPR/wiki/STORM-Simulator) 
 * [2D Brownian motion](https://github.com/christian-7/SMLM_Tutorial/wiki/Simulate-2D-Bronian-motion)
 
-**5. Software**
+**6. Software**
 * [Software](https://github.com/christian-7/SMLM_Tutorial/wiki/5.-Software)
 
-**6. References**
+**7. References**
 * [Literature](https://github.com/christian-7/SMLM_Tutorial/wiki/6.-References)
