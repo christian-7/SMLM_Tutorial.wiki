@@ -36,9 +36,8 @@ Note that the script uses a threshold to discriminate mobile from immobile.
 <img align="right" src="https://github.com/christian-7/SMLM_Tutorial/blob/master/documentation/TrackingPP_7.png" width="900"> 
 <img align="left" src="https://github.com/christian-7/SMLM_Tutorial/blob/master/documentation/MSD_merged.001.png" width="900"> 
 
-<br> <br><br> <br><br> <br><br> <br><br> <br><br> <br><br> <br><br> <br>
+### Analyze confinement <img align="left" src="https://github.com/christian-7/SMLM_Tutorial/blob/master/documentation/Video_S1.gif" width="300"> 
 
-### Analyze confinement
 
 Particles or molecules often don't freely diffuse in a cellular environment. Due to the complexity and density of cellular organelles or the cytoplasm, molecules interact and bind frequently to other cellular components. This might lead to a transient immobilization and can be observed when inspecting the molecules trajectory or the MSD vs. time plot.
 <br><br>
