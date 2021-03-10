@@ -38,3 +38,14 @@ Note that the script uses a threshold to discriminate mobile from immobile.
 <img align="right" src="https://github.com/christian-7/SMLM_Tutorial/blob/master/documentation/TrackingPP_4.png" width="300"> 
 <img align="right" src="https://github.com/christian-7/SMLM_Tutorial/blob/master/documentation/TrackingPP_5.png" width="300"> 
 
+<br> <br><br> <br><br> <br><br> <br><br> <br><br> <br><br> <br><br> <br>
+
+### Analyze confinement
+
+Particles or molecules often don't freely diffuse in a cellular environment. Due to the complexity and density of cellular organelles or the cytoplasm, molecules interact and bind frequently to other cellular components. This might lead to a transient immobilization and can be observed when inspecting the molecules trajectory or the MSD vs. time plot.
+<br><br>
+To identify such a confined period, I have used the so-called confinement index, which was described previously [(Simson, Biophys J, 1995)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1236327/). The algorithm scans the trajectory searching for periods in which the molecule remains in a region considerably longer than expected for (free) Brownian motion. An input parameter is thus the diffusion coefficient as well as the radius of the confined region.      
+
+<img align="left" src="https://github.com/christian-7/SMLM_Tutorial/blob/master/documentation/Video_S1.gif" width="300"> 
+
+
