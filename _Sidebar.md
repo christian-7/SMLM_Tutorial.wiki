@@ -13,7 +13,7 @@
 * [Grouping](https://github.com/christian-7/SMLM_Tutorial/wiki/Grouping)
 * [Counting](https://github.com/christian-7/SMLM_Tutorial/wiki/Counting) 
 
-**3. Spatial Analysis
+**3. Spatial Analysis**
 * [Clustering (under construction)](https://github.com/christian-7/SMLM_Tutorial/wiki/3.-Clustering) 
 
 **4. Tracking**
