@@ -21,7 +21,7 @@
 
 **5. Simulations**
 * [General STORM data](https://github.com/christian-7/SMLM_Tutorial/wiki/STORM-simulator) 
-* [2D Brownian motion (under construction)](https://github.com/christian-7/SMLM_Tutorial/wiki/Simulate-2D-Bronian-motion)
+* [2D Brownian motion](https://github.com/christian-7/SMLM_Tutorial/wiki/Simulate-2D-Bronian-motion)
 
 **6. Software**
 * [Software (under construction)](https://github.com/christian-7/SMLM_Tutorial/wiki/5.-Software)
