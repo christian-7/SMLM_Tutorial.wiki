@@ -1,6 +1,7 @@
 **Introduction**
 * [Home](https://github.com/christian-7/SMLM_Tutorial/wiki)
 * [SMLM 101](https://github.com/christian-7/SMLM_Tutorial/wiki/SMLM-Primer)
+* [What can SMLM do for me? (under constructrion)]
 
 **1. General SMLM processing**
 * [Localize, Filter, Render](https://github.com/christian-7/SMLM_Tutorial/wiki/Basic-SMLM-processing) 
@@ -12,7 +13,7 @@
 * [Grouping](https://github.com/christian-7/SMLM_Tutorial/wiki/Grouping)
 * [Counting](https://github.com/christian-7/SMLM_Tutorial/wiki/Counting) 
 
-**3. Spatial Analysis, Clustering**
+**3. Spatial Analysis
 * [Clustering (under construction)](https://github.com/christian-7/SMLM_Tutorial/wiki/3.-Clustering) 
 
 **4. Tracking**
