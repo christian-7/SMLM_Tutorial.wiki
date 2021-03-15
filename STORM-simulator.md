@@ -1,5 +1,8 @@
 The STORM simulator can be accessed through the SPARTAN software in the [MultiColorSPR](https://github.com/christian-7/MultiColorSPR) repository. A simplified version is provided with the script `simulate_particles_fromGT_1C.mat`. The description below can also be found in the SPARTAN wiki. 
-
+<br><br>
+Note that this simple simulator generates SMLM datasets using calibrated kinetics taken from single-dye measurements as described in [Analyze dye photophysics](https://github.com/christian-7/SMLM_Tutorial/wiki/2.-Photophysics). No tiff stacks are generated. 
+<br><br>
+For more complex simulations, please see other packages such as [VirtualSMLM](https://www.biorxiv.org/content/10.1101/2020.03.05.967893v1) or [SuReSim](https://www.nature.com/articles/nmeth.3775) 
 ***
 
 
