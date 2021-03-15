@@ -5,14 +5,14 @@ The script further offers the possibility to add areas of confinement to the tra
 
 The input parameters are: 
 
-* D           = 0.041;                        % diffusion constant, um2/s 
-* D_conf      = D/100;                        % diffusion constant in confined areas, ?m2/s
-* dwell_time  = 100;                          % time the particle stays in confined area
+* D           = 0.041;                        % diffusion coefficient, um2/s 
+* D_conf      = D/100;                        % diffusion coefficient in confined areas, ?m2/s
+* dwell_time  = 100;                          % time the particle stays in the confined area
 * start       = [0 0];                        % starting coordinates
-* num_steps   = 400;                          % number of steps                   
-* dt          = 0.5;                          % time step, seconds
+* num_steps   = 400;                          % number of time steps                   
+* dt          = 0.5;                          % interval between time steps, seconds
 * dx          = 1;                            % pixel size, um
-* segment     = 30;                           % Sm, segment length in frames
+* segment     = 30;                           % Sm, segment length in frames see [(Simson, Biophys J, 1995)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1236327/) for details
 
 ### Output from the script  <img align="right" src="https://github.com/christian-7/SMLM_Tutorial/blob/master/documentation/Sim_RW.png" width="400">
 
@@ -20,7 +20,7 @@ The script first calculates a random walk according to the defined parameters an
 <br> <br> 
 The following cell provides the option to save the trajectory as an animated plot such as the examples shown here. 
 <br> <br> 
-The next part calculates the confinement index according to [(Simson, Biophys J, 1995)(https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1236327/). The algorithm scans the trajectory searching for periods in which the molecule remains in a region considerably longer than expected for (free) Brownian motion. An input parameter is thus the diffusion coefficient as well as the radius of the confined region.    
+The next part calculates the confinement index according to [(Simson, Biophys J, 1995)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1236327/). The algorithm scans the trajectory searching for periods in which the molecule remains in a region considerably longer than expected for (free) Brownian motion. An input parameter is thus the diffusion coefficient as well as the radius of the confined region.    
 
 <img align="left" src="https://github.com/christian-7/SMLM_Tutorial/blob/master/documentation/Sim_RW_1.png" width="900">
 <img align="left" src="https://github.com/christian-7/SMLM_Tutorial/blob/master/documentation/Sim_RW_2.png" width="900">
