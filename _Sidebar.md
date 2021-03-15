@@ -1,7 +1,7 @@
 **Introduction**
 * [Home](https://github.com/christian-7/SMLM_Tutorial/wiki)
 * [SMLM 101](https://github.com/christian-7/SMLM_Tutorial/wiki/SMLM-Primer)
-* [What can SMLM do for me? (under constructrion)]
+* [What can SMLM do for me and what not? (under constructrion)]
 
 **1. General SMLM processing**
 * [Localize, Filter, Render](https://github.com/christian-7/SMLM_Tutorial/wiki/Basic-SMLM-processing) 
