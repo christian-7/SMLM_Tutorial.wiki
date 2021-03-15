@@ -3,7 +3,7 @@
 <br> <br> 
 The script further offers the possibility to add areas of confinement to the trajectory. These are simply regions with a different diffusion coefficient _D_conf_ (see below). Such trajectories can serve to test and calibrate means to identify confinements such as the confinement index. Look [here](https://github.com/christian-7/SMLM_Tutorial/wiki/SPT-processing) for more details.   
 
-The input parameters are: 
+**The input parameters are:** 
 
 * D           = 0.041;                        % diffusion coefficient, um2/s 
 * D_conf      = D/100;                        % diffusion coefficient in confined areas, ?m2/s
