@@ -30,15 +30,15 @@ Taken together, an SMLM reconstruction represents a probability map of the posit
  <br> <br>
 An important parameter is the pixel size. Although in SMLM we achieve nanometer precision, we might not have enough localizations (density) to populate all pixels within an image adequately (undersampling). Conversely, we don't want to lose resolution by choosing a too-large pixel size. Typically, choosing the pixel size around the localization precision (10-20 nm) is a good starting point.  
 
-<img align="right" src="https://github.com/christian-7/SMLM_Tutorial/blob/master/documentation/U2OS_2D_Phal_A647_oN_30ms_gain200_Glox_1_10nmpxl.png" width="410">
+<img align="right" src="https://github.com/christian-7/SMLM_Tutorial/blob/master/documentation/U2OS_2D_Phal_A647_oN_30ms_gain200_Glox_1_10nmpxl.png" width="420">
 
 
-<img align="right" src="https://github.com/christian-7/SMLM_Tutorial/blob/master/documentation/U2OS_2D_Phal_A647_oN_30ms_gain200_Glox_1_10nmpxl_Gaussian.png" width="410">
+<img align="right" src="https://github.com/christian-7/SMLM_Tutorial/blob/master/documentation/U2OS_2D_Phal_A647_oN_30ms_gain200_Glox_1_10nmpxl_Gaussian.png" width="420">
 
 10 nm pxl size / 10 nm pxl size, gaussian blur
 
-<img align="right" src="https://github.com/christian-7/SMLM_Tutorial/blob/master/documentation/U2OS_2D_Phal_A647_oN_30ms_gain200_Glox_1_40nmpxl.png" width="410">
+<img align="right" src="https://github.com/christian-7/SMLM_Tutorial/blob/master/documentation/U2OS_2D_Phal_A647_oN_30ms_gain200_Glox_1_40nmpxl.png" width="420">
 
-<img align="right" src="https://github.com/christian-7/SMLM_Tutorial/blob/master/documentation/U2OS_2D_Phal_A647_oN_30ms_gain200_Glox_1_160nmpxl.png" width="410">
+<img align="right" src="https://github.com/christian-7/SMLM_Tutorial/blob/master/documentation/U2OS_2D_Phal_A647_oN_30ms_gain200_Glox_1_160nmpxl.png" width="420">
 
 40 nm pxl size / 160 nm pxl size, gaussian blur
