@@ -5,9 +5,9 @@
 
 ## Localization <img align="right" src="https://github.com/christian-7/SMLM_Tutorial/blob/master/documentation/Loc_pipeline.png" width="250">
 
-Data processing in SMLM starts with localizing the single-molecule blinking event. As shown in the example above, after a typical acquisition you will have an image stack with raw camera frames, each containing a number of emitting molecules. In the simplest case, the localizer algorithm first segments molecule candidates using a filter (e.g. local maximum), then performs a 2D Gaussian fitting to determine the center of the PSF. Importantly, the second step then reaches sub-pixel accuracy eventually allowing localization at nanometer precision.   
+Data processing in SMLM starts with localizing the single-molecule blinking events. As shown in the example above, after a typical acquisition you will have an image stack with raw camera frames, each containing a number of emitting molecules. In the simplest case, the localization algorithm first segments molecule candidates using a filter (e.g. local maximum), then performs a 2D Gaussian fitting to determine the center of the PSF. Importantly, the second step then reaches sub-pixel accuracy eventually allowing localization at nanometer precision.   
 
-Even though this process seems trivial, the performance of a localizer can vary dramatically and many excellent implementations have been developed. All with their own subtleties and specialties. An overview, comparison and benchmarking can be found on the websites of the [SMLM software challenge](http://bigwww.epfl.ch/smlm/index.html#&panel1-1). Since this might be overwhelming at first and many of these software require some programming experience, in the [Software](https://github.com/christian-7/SMLM_Tutorial/wiki/5.-Software) section I give a few options to get you started. 
+Even though this process seems trivial, the performance of a localizer can vary dramatically and many excellent implementations have been developed. All with their own subtleties and specialties (e.g. 3D or high-density binking). An overview, comparison and benchmarking can be found on the websites of the [SMLM software challenge](http://bigwww.epfl.ch/smlm/index.html#&panel1-1). Since this might be overwhelming at first and many of these programs require expert knowledge or programming experience, in the [Software](https://github.com/christian-7/SMLM_Tutorial/wiki/5.-Software) section I give a few options to get you started. 
 
 ## Correction
 
@@ -28,7 +28,7 @@ Images in SMLM are reconstructions of the localization data into a pixelated for
  <br> <br>
 Taken together, an SMLM reconstruction represents a probability map of the positions of all the molecules within the sample. 
  <br> <br>
-An important parameter is the pixel size. Although in SMLM we achieve nanometer precision, we might not have enough localizations (density) to populate all pixels within an image adequately (undersampling). Conversely, we don't want to lose resolution by choosing a too-large pixel size. Typically, choosing the pixel size around the localization precision (10-20 nm) is a good starting point.  
+An important parameter is the pixel size. Although in SMLM we achieve nanometer precision, we might not have enough localizations (density) to populate all pixels within an image adequately (undersampling). Conversely, we don't want to lose resolution by choosing a too-large pixel size. Typically, choosing the pixel size around the localization precision (10-20 nm) is a good starting point. Changing the pixel size or other processing steps such as gaussian filtering will affect the representation of the dataset. See some examples below. It is thus important to consider the performance of your imaging setup, the size of the expected structures, and the density of the dataset when reconstructing an image. 
 
 <img align="left" src="https://github.com/christian-7/SMLM_Tutorial/blob/master/documentation/Rendering.001.png" width="900">
 
