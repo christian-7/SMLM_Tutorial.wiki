@@ -11,7 +11,7 @@ Even though this process seems trivial, the performance of a localizer can vary 
 
 ## Correction
 
-Following the localization step, the dataset needs to be corrected for sample drift. Since SMLM acquisitions can take a while, the sample will drift during the experiment. While axial drift can often be prevented using an autofocus system, lateral drift is often evident after a few thousand frames due to the nanometer precision of the localization. There are two simple ways to correct for lateral sample drift, one is software-based, the other one uses fiducial marker (beads) to track and subsequently correct the drift. Both are explained in the section about [drift correction](https://github.com/christian-7/SMLM_Tutorial/wiki/Drift-Correction). 
+Following the localization step, the dataset needs to be corrected for sample drift. Since SMLM acquisitions can take a while, the sample will drift during the experiment. While axial drift can often be compensated using an automatic focus-lock system, lateral drift is usually evident after a few thousand frames due to the nanometer precision of the localization. There are two simple ways to correct for lateral sample drift, one is software-based, the other one uses fiducial markers (beads) to track and subsequently correct the lateral drift. Both are explained in the section about [drift correction](https://github.com/christian-7/SMLM_Tutorial/wiki/Drift-Correction). 
 
 ## Filtering
 
@@ -29,3 +29,16 @@ Images in SMLM are reconstructions of the localization data into a pixelated for
 Taken together, an SMLM reconstruction represents a probability map of the positions of all the molecules within the sample. 
  <br> <br>
 An important parameter is the pixel size. Although in SMLM we achieve nanometer precision, we might not have enough localizations (density) to populate all pixels within an image adequately (undersampling). Conversely, we don't want to lose resolution by choosing a too-large pixel size. Typically, choosing the pixel size around the localization precision (10-20 nm) is a good starting point.  
+
+<img align="right" src="https://github.com/christian-7/SMLM_Tutorial/blob/master/documentation/U2OS_2D_Phal_A647_oN_30ms_gain200_Glox_1_10nmpxl.png" width="410">
+
+
+<img align="right" src="https://github.com/christian-7/SMLM_Tutorial/blob/master/documentation/U2OS_2D_Phal_A647_oN_30ms_gain200_Glox_1_10nmpxl_Gaussian.png" width="410">
+
+10 nm pxl size / 10 nm pxl size, gaussian blur
+
+<img align="right" src="https://github.com/christian-7/SMLM_Tutorial/blob/master/documentation/U2OS_2D_Phal_A647_oN_30ms_gain200_Glox_1_40nmpxl.png" width="410">
+
+<img align="right" src="https://github.com/christian-7/SMLM_Tutorial/blob/master/documentation/U2OS_2D_Phal_A647_oN_30ms_gain200_Glox_1_160nmpxl.png" width="410">
+
+40 nm pxl size / 160 nm pxl size, gaussian blur
